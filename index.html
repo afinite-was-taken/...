@@ -1,0 +1,78 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<title>Random AURA Generator</title>
+<style>
+body {
+  margin: 0;
+  min-height: 100vh;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  background: radial-gradient(circle at top, #5c1a72 0%, #1a1b4c 40%, #0d0d24 100%);
+  color: #f4f4ff;
+  font-family: "Segoe UI", Tahoma, Geneva, Verdana, sans-serif;
+}
+.container {
+  text-align: center;
+  padding: 40px;
+  border-radius: 24px;
+  box-shadow: 0 25px 80px rgba(0, 0, 0, 0.35);
+  background: rgba(255, 255, 255, 0.08);
+  backdrop-filter: blur(14px);
+  border: 1px solid rgba(255, 255, 255, 0.12);
+  max-width: 420px;
+  width: 90%;
+}
+h1 {
+  margin: 0 0 24px;
+  font-size: 2.4rem;
+  letter-spacing: 1px;
+  text-transform: uppercase;
+}
+.button {
+  font-size: 18px;
+  padding: 14px 28px;
+  background: linear-gradient(90deg, #ff8a00, #e52e71);
+  color: white;
+  border: none;
+  border-radius: 999px;
+  cursor: pointer;
+  transition: transform 0.2s ease, box-shadow 0.2s ease;
+  box-shadow: 0 16px 32px rgba(229, 46, 113, 0.28);
+}
+.button:hover {
+  transform: translateY(-2px);
+  box-shadow: 0 20px 42px rgba(229, 46, 113, 0.36);
+}
+#result {
+  font-size: 4rem;
+  color: #fff;
+  font-weight: 800;
+  text-shadow: 0 0 24px rgba(255, 255, 255, 0.35);
+  margin-top: 28px;
+  min-height: 1.2em;
+}
+.footer {
+  margin-top: 26px;
+  font-size: 0.95rem;
+  color: rgba(255, 255, 255, 0.75);
+}
+</style>
+</head>
+<body>
+<div class="container">
+  <h1>Random AURA Generator</h1>
+  <button class="button" onclick="generateNumber()">Aura Checker</button>
+  <p id="result"></p>
+  <div class="footer">- Denith + AI :D</div>
+</div>
+<script>
+function generateNumber() {
+  const number = Math.floor(Math.random() * 100);
+  document.getElementById("result").textContent = number;
+}
+</script>
+</body>
+</html>
